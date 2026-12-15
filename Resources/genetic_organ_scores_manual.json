@@ -1,0 +1,32 @@
+[
+    {
+        "Cancer Code":"KIRC",
+        "Cancer Type":"Kidney cancer",
+        "Organ":"Kidney",
+        "Association Score":0.85
+    },
+    {
+        "Cancer Code":"PRAD",
+        "Cancer Type":"Prostate cancer",
+        "Organ":"Prostate",
+        "Association Score":0.03
+    },
+    {
+        "Cancer Code":"COAD",
+        "Cancer Type":"Colorectal cancer",
+        "Organ":"Colon",
+        "Association Score":0.05
+    },
+    {
+        "Cancer Code":"BRCA",
+        "Cancer Type":"Breast cancer",
+        "Organ":"Breast",
+        "Association Score":0.50
+    },
+    {
+        "Cancer Code":"LUAD",
+        "Cancer Type":"Lung adenocarcinoma",
+        "Organ":"Lung",
+        "Association Score":0.23
+    }
+]
